@@ -1,0 +1,28 @@
+league,season,season_complete,subset_1516,focus_team,matches,shots,penalties,with_freeze_frame,goals
+Bundesliga,2015/2016,False,False,Bayer Leverkusen,34,840,10,831,90
+Bundesliga,2023/2024,False,False,Bayer Leverkusen,34,916,8,908,110
+La Liga,1973/1974,False,False,,1,28,0,28,5
+La Liga,2004/2005,False,False,Barcelona,7,158,1,157,18
+La Liga,2005/2006,False,False,Barcelona,17,433,9,428,52
+La Liga,2006/2007,False,False,Barcelona,26,681,9,675,77
+La Liga,2007/2008,False,False,Barcelona,27,700,15,687,88
+La Liga,2008/2009,False,False,Barcelona,31,765,11,755,120
+La Liga,2009/2010,False,False,Barcelona,35,843,3,840,111
+La Liga,2010/2011,False,False,Barcelona,33,739,9,730,103
+La Liga,2011/2012,False,False,Barcelona,37,873,15,862,134
+La Liga,2012/2013,False,False,Barcelona,32,721,7,714,132
+La Liga,2013/2014,False,False,Barcelona,31,810,10,802,103
+La Liga,2014/2015,False,False,Barcelona,38,931,12,920,127
+La Liga,2015/2016,True,True,,380,9168,97,9087,1014
+La Liga,2016/2017,False,False,Barcelona,34,882,8,874,133
+La Liga,2017/2018,False,False,Barcelona,36,971,6,965,114
+La Liga,2018/2019,False,False,Barcelona,34,887,9,878,110
+La Liga,2019/2020,False,False,Barcelona,33,752,12,744,101
+La Liga,2020/2021,False,False,Barcelona,35,839,12,829,111
+Ligue 1,2015/2016,False,True,,377,8814,91,8731,916
+Ligue 1,2021/2022,False,False,Paris Saint-Germain,26,681,9,672,81
+Ligue 1,2022/2023,False,False,Paris Saint-Germain,32,851,11,842,108
+Premier League,2003/2004,False,False,Arsenal,38,929,11,923,94
+Premier League,2015/2016,True,True,,380,9908,91,9835,988
+Serie A,1986/1987,False,False,,1,35,0,35,4
+Serie A,2015/2016,True,True,,380,9998,121,9881,951
