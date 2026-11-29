@@ -4,6 +4,7 @@ Data Science Toolbox Group Sprint 2 - Data at Scale.
 
 **Question:** does modelling the players around a shot as a graph predict goals better than treating them as an
 unordered set? 
+
 **Data:** StatsBomb open-data freeze frames from the men's top-5 European leagues. Available at https://github.com/hudl/open-data.git.
 
 ## Project group
