@@ -11,7 +11,9 @@ unordered set?
 - Dylan:
 - Luke:
 - Pietro:
-  *(contributions to be added)*
+  
+*(contributions to be added)*
+  
 Each member also undertook an experiment with the graph model to explore and contribute to the group project (see `combined_project_report.pdf` for which experiment each member explored)
 
 ## Preparation
