@@ -5,8 +5,6 @@ Data Science Toolbox Group Sprint 2 - Data at Scale.
 **Question:** does modelling the players around a shot as a graph predict goals better than treating them as an
 unordered set? 
 
-**Data:** StatsBomb open-data freeze frames from the men's top-5 European leagues. Available at https://github.com/hudl/open-data.git.
-
 ## Project group
 - Don: built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
 - Dylan:
@@ -42,4 +40,5 @@ Most matches come from four complete 2015/16 seasons (Premier League, La Liga, S
 seasons contain only one club's matches (for example Barcelona in the Messi era and Arsenal's 2003/04 "Invincibles"
 season), so they are a biased sample. The notebooks flag these and use the complete 2015/16 matches for evaluation.
 
-Data: StatsBomb open data, https://github.com/hudl/open-data (attribution required).
+**Data**
+StatsBomb open-data freeze frames from the men's top-5 European leagues. Available at https://github.com/hudl/open-data.git. (attribution required).
