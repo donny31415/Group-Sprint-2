@@ -1,0 +1,7 @@
+comparison,log loss difference,95% CI low,95% CI high,verdict
+graph − set (ensembles),-0.0006286619463935494,-0.001851270638924719,0.0006581531067559494,equivalent (interval inside ±0.0025)
+graph − set (single models),0.0004297457926440984,-0.0007922810907180893,0.001738968465734919,equivalent (interval inside ±0.0025)
+graph − StatsBomb xG (ensemble),0.00018694315690901645,-0.004442102391698545,0.004535215826165619,inconclusive (interval wider than ±0.0025)
+set − StatsBomb xG (ensemble),0.0008156051460742218,-0.003740152587904393,0.004938071770222436,inconclusive (interval wider than ±0.0025)
+graph − StatsBomb xG (single models),0.0016897140698778038,-0.002851714676488002,0.005973040060812745,inconclusive (interval wider than ±0.0025)
+set − StatsBomb xG (single models),0.0012599682889402745,-0.00326425191943434,0.005409812190071506,inconclusive (interval wider than ±0.0025)
