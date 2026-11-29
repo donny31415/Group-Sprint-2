@@ -14,7 +14,7 @@ unordered set?
   
 *(contributions to be added)*
   
-Each member also undertook an experiment to explore and fine tune the graph model. This is combined together in `02-Analysis.ipynb` and discussed further in each member's section in `combined_project_report.pdf`.
+Each member also undertook an experiment to explore and fine tune the graph model. This is combined together in `02-Analysis.ipynb` successively to build the 'best' version of the graph model. Each experiment is discussed in depth by its respective member in `combined_project_report.pdf`.
 
 ## Preparation
 Python 3.9+ with:
