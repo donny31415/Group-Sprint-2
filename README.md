@@ -7,7 +7,7 @@ unordered set?
 **Data:** StatsBomb open-data freeze frames from the men's top-5 European leagues. Available at https://github.com/hudl/open-data.git.
 
 ## Project group
-- Don: responsible for the data pipeline (importing, processing and model-ready)
+- Don: built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
 - Dylan:
 - Luke:
 - Pietro:
