@@ -1,6 +1,6 @@
 # Set vs Graphical Neural Networks for Expected Goals (xG)
 
-Data Science Toolbox: Assessment 2 - Data at Scale.
+Data Science Toolbox Group Sprint 2 - Data at Scale.
 
 **Question:** does modelling the players around a shot as a graph predict goals better than treating them as an
 unordered set? 
