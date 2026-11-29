@@ -40,5 +40,4 @@ Most matches come from four complete 2015/16 seasons (Premier League, La Liga, S
 seasons contain only one club's matches (for example Barcelona in the Messi era and Arsenal's 2003/04 "Invincibles"
 season), so they are a biased sample. The notebooks flag these and use the complete 2015/16 matches for evaluation.
 
-**Data**
-StatsBomb open-data freeze frames from the men's top-5 European leagues. Available at https://github.com/hudl/open-data.git. (attribution required).
+**Data:** StatsBomb open-data freeze frames from the men's top-5 European leagues. Available at https://github.com/hudl/open-data.git. (attribution required).
