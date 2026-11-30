@@ -25,12 +25,11 @@ pip install numpy pandas matplotlib requests tqdm scikit-learn torch
 No GPU is needed. `02-Analysis.ipynb` runs in about 25–45 minutes on a laptop CPU.
 
 ## Reading order
-1. `01_Report` is the natural starting point. It summaries the project and each member of the group discusses in depth about their individual contributions. It breaksdown the notebooks in `03-Supplements`.
+1. `01_Report` is the natural starting point. It summarises the project and each member of the group discusses in depth about their individual contributions. Specificially, it breaks down the notebooks in `03-Supplements` (ideally the report should be read alonside the notebooks)
 2.  `01-Data.ipynb` downloads the StatsBomb open data from GitHub (a few minutes on the first run, cached after
    that), builds `shot_table.csv`, `player_table.csv` and `feature_columns.json`.
 3. `02-Analysis.ipynb`: graph construction, the set and graph models, tuning experiments, the final set-vs-graph
-   test, and the scaling analysis.
-   Must be run after `01-Data.ipynb`.
+   test, and the scaling analysis. Must be run after `01-Data.ipynb`.
 4. All the data (raw and processed) which are used throughout this project can be found in `02_Data`.
 5. All the results and figures from this project are collected in `01-Report` and are discussed in `combined_project_report`.
    
