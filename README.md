@@ -6,12 +6,10 @@ Data Science Toolbox Group Sprint 2 - Data at Scale.
 unordered set? 
 
 ## Project group
-- Don: built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
-- Dylan: trained and evaluated the models, handled the nois, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
-- Luke:
-- Pietro:
-  
-*(contributions to be added)*
+- Don: Built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
+- Dylan: Trained and evaluated the models, handled the nois, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
+- Luke: Researched GNNs in order to plan our project structure and model pipeline.
+- Pietro: Built the graph neighbourhood and edges, designed importance features and trialed them on an experimental model and in turn decided which were to be added to the final model.
   
 Each member also undertook an experiment to explore and fine tune the graph model. This is combined together in `02-Analysis.ipynb` successively to build the 'best' version of the graph model. Each experiment is discussed in depth by its respective member in `combined_project_report.pdf`.
 
