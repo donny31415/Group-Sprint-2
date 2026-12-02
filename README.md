@@ -7,7 +7,7 @@ unordered set?
 
 ## Project group
 - Don: Built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
-- Dylan: Trained and evaluated the models, handled the nois, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
+- Dylan: Trained and evaluated the models, handled the noise, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
 - Luke: Researched GNNs in order to plan our project structure and model pipeline.
 - Pietro: Built the graph neighbourhood and edges, designed importance features and trialed them on an experimental model and in turn decided which were to be added to the final model.
   
