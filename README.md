@@ -6,12 +6,12 @@ Data Science Toolbox Group Sprint 2 - Data at Scale.
 unordered set? 
 
 ## Project group
-- Don: Built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
-- Dylan: Trained and evaluated the models, handled the noise, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
-- Luke: Researched graphical neural network theory in order to plan our project structure and model pipeline.
-- Pietro: Built the graph neighbourhood and edges, designed importance features and trialed them on an experimental model and in turn decided which were to be added to the final model.
-  
-Each member also undertook an experiment to explore and fine tune the graph model. This is combined together in `02-Analysis.ipynb` successively to build the 'best' version of the graph model. Each experiment is discussed in depth by its respective member in `combined_project_report.pdf`.
+- Don: Built the data pipeline (`01-Data.ipynb`), ran the training data experiment (`5.5` in `02-Analysis`) and explored scaling to 1000x the data (`7.2, 7.3, 7.4`).
+- Dylan: Trained and evaluated the models, handled the noise, ran the aggregation experiment (`5.3`) and the final test (`6`), and measured and modelled the scaling (`7.1, 7.5, 7.6`).
+- Luke: Researched graph neural network theory to plan the project structure and model pipeline (`3`). Tested permutation invariance, variable input size and message passing on small examples (`Luke/`).
+- Pietro: Designed the graph neighbourhood and edge rules (`2`) and the geometry features measuring how much each defender matters. Trialled them on an experimental goalpost-aware model (`Pietro/`) and decided which to add to the final model.
+
+The experiments are combined in `02-Analysis.ipynb`, where each one keeps the best setting for the next to build the final graph model. Each experiment is discussed by the member who ran it in `combined_project_report.pdf`.
 
 ## Preparation
 Python 3.9+ with:
