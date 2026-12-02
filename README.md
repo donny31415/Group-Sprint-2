@@ -8,7 +8,7 @@ unordered set?
 ## Project group
 - Don: Built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
 - Dylan: Trained and evaluated the models, handled the noise, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
-- Luke: Researched GNNs in order to plan our project structure and model pipeline.
+- Luke: Researched graphical neural network theory in order to plan our project structure and model pipeline.
 - Pietro: Built the graph neighbourhood and edges, designed importance features and trialed them on an experimental model and in turn decided which were to be added to the final model.
   
 Each member also undertook an experiment to explore and fine tune the graph model. This is combined together in `02-Analysis.ipynb` successively to build the 'best' version of the graph model. Each experiment is discussed in depth by its respective member in `combined_project_report.pdf`.
@@ -41,6 +41,9 @@ season), so they are a biased sample. The notebooks flag these and use the compl
 
 ## AI usage statement
 
-We took ideas and general approaches from existing public work, namely Rowlinson's expected-goals thesis repository (https://github.com/andrewRowlinson/expected-goals-thesis) for downloading the StatsBomb open data and building freeze-frame features, and PyTorch Geometric / torch_scatter (https://github.com/pyg-team/pytorch_geometric) for the message-passing and aggregation structure of the graph model.
+The ideas and general approaches in this project come from existing public work. These sources are cited where they are used in the notebooks and the report.
+
+AI was used in the supplement to implement these ideas and adapt them to our project. All AI assisted code is in
+`01-Data.ipynb` and `02-Analysis.ipynb`, and each notebook carries its own AI usage statement.
 
 We used AI assistance to tailor this code and procedure to our project and assessment goals: adapting the data pipeline to our set-vs-graph question, structuring the experiments and statistical comparisons, and debugging and explaining code. All code was run, checked and understood by the group. `combined_project_report.pdf` was written entirely by the group members by hand.
