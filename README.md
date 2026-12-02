@@ -8,7 +8,7 @@ unordered set?
 ## Project group
 - Don: Built the data pipeline (`01-Data.ipynb`), ran the training data experiment (`5.5` in `02-Analysis`) and explored scaling to 1000x the data (`7.2, 7.3, 7.4`).
 - Dylan: Trained and evaluated the models, handled the noise, ran the aggregation experiment (`5.3`) and the final test (`6`), and measured and modelled the scaling (`7.1, 7.5, 7.6`).
-- Luke: Researched graph neural network theory to plan the project structure and model pipeline (`3`). Tested permutation invariance, variable input size and message passing on small examples (`Luke/`).
+- Luke: Researched graph neural network theory to plan the project structure and model pipeline (`3`). Converted freeze frame JSON files into visual graphs. Tested permutation invariance, variable input size and message passing on small examples (`Luke/`).
 - Pietro: Designed the graph neighbourhood and edge rules (`2`) and the geometry features measuring how much each defender matters. Trialled them on an experimental goalpost-aware model (`Pietro/`) and decided which to add to the final model.
 
 The experiments are combined in `02-Analysis.ipynb`, where each one keeps the best setting for the next to build the final graph model. Each experiment is discussed by the member who ran it in `combined_project_report.pdf`.
