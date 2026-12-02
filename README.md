@@ -7,7 +7,7 @@ unordered set?
 
 ## Project group
 - Don: built the data pipeline (StatsBomb download → cleaned CSVs → model-ready shot and player tables with a match-level split)
-- Dylan:
+- Dylan: trained and evaluated the models, handled the nois, ran the aggregation experiment (5.3) and the final test (6), and measured and modelled the scaling (7.1, 7.5 and 7.6).
 - Luke:
 - Pietro:
   
